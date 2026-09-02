@@ -1,5 +1,5 @@
 # Hi everyone, I'm Waleed Amjad! 👋
-## A Learning Developer & AI Student
+## An Agentic AI/ML Developer building intelligent systems across Computer Vision, LLMs, and applied machine learning.
 
 - 🎓 Studying at **The University of Faisalabad**
 - 🤖 Major: **Artificial Intelligence**
