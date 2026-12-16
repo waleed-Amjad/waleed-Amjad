@@ -19,16 +19,12 @@
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=waleed-Amjad&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" width="54%" alt="Waleed Amjad's GitHub stats: stars, commits, pull requests, issues, and contributed repositories" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=waleed-Amjad&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=8" width="35%" alt="Most used languages in Waleed Amjad's public repositories" />
+  <img src="https://github-readme-stats.vercel.app/api?username=waleed-Amjad&amp;show_icons=true&amp;hide_border=true&amp;bg_color=121A24&amp;title_color=82D8ED&amp;text_color=C7D7E4&amp;icon_color=52B9D6&amp;ring_color=52B9D6" width="54%" alt="Waleed Amjad's GitHub stats: stars, commits, pull requests, issues, and contributed repositories" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=waleed-Amjad&amp;layout=compact&amp;hide_border=true&amp;langs_count=8&amp;bg_color=121A24&amp;title_color=82D8ED&amp;text_color=C7D7E4" width="35%" alt="Most used languages in Waleed Amjad's public repositories" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=waleed-Amjad&amp;theme=tokyonight&amp;hide_border=true" width="66%" alt="GitHub contribution totals, current streak, and longest streak" />
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/7C3AED/waleed-Amjad" width="90%" alt="Waleed Amjad's GitHub contribution calendar for the past year" />
+  <img src="https://streak-stats.demolab.com?user=waleed-Amjad&amp;hide_border=true&amp;background=121A24&amp;ring=52B9D6&amp;fire=52B9D6&amp;currStreakNum=E4EEF5&amp;currStreakLabel=82D8ED&amp;sideNums=E4EEF5&amp;sideLabels=C7D7E4&amp;dates=9EB2C3&amp;stroke=31475B" width="66%" alt="GitHub contribution totals, current streak, and longest streak" />
 </p>
 
 
