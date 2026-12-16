@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="232" viewBox="0 0 960 232" role="img" aria-labelledby="title description">
   <title id="title">Waleed Amjad</title>
-  <desc id="description">Agentic AI and ML Developer building with LLMs, agents, and computer vision.</desc>
+  <desc id="description">Agentic AI and ML Engineer building with LLMs, agents, and computer vision.</desc>
   <defs>
     <linearGradient id="background" x1="0%" y1="10%" x2="100%" y2="100%">
       <stop stop-color="#101c3d" />
@@ -37,7 +37,7 @@
     <path d="M22 46V26Q22 22 26 22H46M914 210H934Q938 210 938 206V186" stroke="#b5ddf4" stroke-opacity="0.55" stroke-width="1.5" fill="none" />
     <g fill="#f5f9ff" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
       <text x="480" y="88" font-size="63" font-weight="700">Waleed Amjad</text>
-      <text x="480" y="125" font-size="26" fill="#d9eaff">Agentic AI / ML Developer</text>
+      <text x="480" y="125" font-size="26" fill="#d9eaff">Agentic AI / ML Engineer</text>
     </g>
     <text x="225" y="169" textLength="510" lengthAdjust="spacing" clip-path="url(#typing)" fill="#a9f4e3" font-family="Consolas, Menlo, monospace" font-size="20">Building with LLMs, agents &amp; computer vision</text>
   </g>

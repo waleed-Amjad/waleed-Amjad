@@ -18,14 +18,17 @@
 
 ## GitHub activity
 
-| GitHub | Activity |
-| --- | --- |
-| [Repositories](https://github.com/waleed-Amjad?tab=repositories) | Browse my public projects |
-| [Followers](https://github.com/waleed-Amjad?tab=followers) | ![GitHub follower count](https://img.shields.io/github/followers/waleed-Amjad?style=flat&color=167B82&label=followers) |
-| Stars received | ![Stars across my public repositories](https://img.shields.io/github/stars/waleed-Amjad?style=flat&color=167B82&label=stars) |
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=waleed-Amjad&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" width="54%" alt="Waleed Amjad's GitHub stats: stars, commits, pull requests, issues, and contributed repositories" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=waleed-Amjad&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=8" width="35%" alt="Most used languages in Waleed Amjad's public repositories" />
+</p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=waleed-Amjad&layout=compact&langs_count=10&theme=dark" />
+  <img src="https://streak-stats.demolab.com?user=waleed-Amjad&amp;theme=tokyonight&amp;hide_border=true" width="66%" alt="GitHub contribution totals, current streak, and longest streak" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/7C3AED/waleed-Amjad" width="90%" alt="Waleed Amjad's GitHub contribution calendar for the past year" />
 </p>
 
 
