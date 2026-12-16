@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-intro.svg" width="960" alt="Waleed Amjad · Agentic AI and ML Developer · Building with LLMs, agents, and computer vision" />
+  <img src="assets/profile-intro.svg" width="960" alt="Waleed Amjad · Agentic AI and ML Engineer · Building with LLMs, agents, and computer vision" />
 </p>
 
 - 🎓 Studying at **The University of Faisalabad**
