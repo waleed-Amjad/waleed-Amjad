@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="232" viewBox="0 0 960 232" role="img" aria-labelledby="title description">
+  <title id="title">Waleed Amjad</title>
+  <desc id="description">Agentic AI and ML Developer building with LLMs, agents, and computer vision.</desc>
+  <defs>
+    <linearGradient id="background" x1="0%" y1="10%" x2="100%" y2="100%">
+      <stop stop-color="#101c3d" />
+      <stop offset="0.58" stop-color="#17345b" />
+      <stop offset="1" stop-color="#14575d" />
+    </linearGradient>
+    <linearGradient id="wave" x1="0%" x2="100%">
+      <stop stop-color="#5799fe" stop-opacity="0.12" />
+      <stop offset="1" stop-color="#6cf7cf" stop-opacity="0.35" />
+    </linearGradient>
+    <clipPath id="canvas"><rect width="960" height="232" rx="18" /></clipPath>
+    <clipPath id="typing"><rect class="reveal" x="222" y="142" width="525" height="37" /></clipPath>
+  </defs>
+  <style>
+    .wave { animation: drift 9s ease-in-out infinite alternate; }
+    .reveal { animation: type 9s steps(48, end) infinite; }
+    @keyframes drift {
+      from { transform: translateX(-18px); }
+      to { transform: translateX(38px); }
+    }
+    @keyframes type {
+      0%, 7% { width: 0; }
+      34%, 90% { width: 525px; }
+      100% { width: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .wave, .reveal { animation: none; }
+    }
+  </style>
+  <g clip-path="url(#canvas)">
+    <rect width="960" height="232" fill="url(#background)" />
+    <path class="wave" d="M-55 216C119 260 292 214 431 207S717 232 1015 175V245H-55Z" fill="url(#wave)" />
+    <path d="M-12 234C178 198 224 216 379 223S719 188 973 214V245H-12Z" fill="#08162c" fill-opacity="0.45" />
+    <path d="M22 46V26Q22 22 26 22H46M914 210H934Q938 210 938 206V186" stroke="#b5ddf4" stroke-opacity="0.55" stroke-width="1.5" fill="none" />
+    <g fill="#f5f9ff" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+      <text x="480" y="88" font-size="63" font-weight="700">Waleed Amjad</text>
+      <text x="480" y="125" font-size="26" fill="#d9eaff">Agentic AI / ML Developer</text>
+    </g>
+    <text x="225" y="169" textLength="510" lengthAdjust="spacing" clip-path="url(#typing)" fill="#a9f4e3" font-family="Consolas, Menlo, monospace" font-size="20">Building with LLMs, agents &amp; computer vision</text>
+  </g>
+</svg>

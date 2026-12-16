@@ -1,5 +1,6 @@
-# Hi everyone, I'm Waleed Amjad! 👋
-## An Agentic AI/ML Developer building intelligent systems across Computer Vision, LLMs, and applied machine learning.
+<p align="center">
+  <img src="assets/profile-intro.svg" width="960" alt="Waleed Amjad · Agentic AI and ML Developer · Building with LLMs, agents, and computer vision" />
+</p>
 
 - 🎓 Studying at **The University of Faisalabad**
 - 🤖 Major: **Artificial Intelligence**
@@ -15,10 +16,13 @@
 
 <hr>
 
-<!-- GitHub Stats -->
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=waleed-Amjad&show_icons=true&include_all_commits=true&count_private=true&theme=dark" />
-</p>
+## GitHub activity
+
+| GitHub | Activity |
+| --- | --- |
+| [Repositories](https://github.com/waleed-Amjad?tab=repositories) | Browse my public projects |
+| [Followers](https://github.com/waleed-Amjad?tab=followers) | ![GitHub follower count](https://img.shields.io/github/followers/waleed-Amjad?style=flat&color=167B82&label=followers) |
+| Stars received | ![Stars across my public repositories](https://img.shields.io/github/stars/waleed-Amjad?style=flat&color=167B82&label=stars) |
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=waleed-Amjad&layout=compact&langs_count=10&theme=dark" />
